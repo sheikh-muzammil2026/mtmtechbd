@@ -1,16 +1,8 @@
-import { Roboto } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import CursorTrail from "@/components/CursorTrail";
 import MaintenanceModal from "@/components/MaintenanceModal";
-
-const fontRoboto = Roboto({
-  weight: ["400", "500", "700"],
-  subsets: ["latin"],
-  variable: "--font-roboto",
-  display: "swap",
-});
 
 const fontBornomala = localFont({
   src: [
@@ -27,6 +19,7 @@ const fontBornomala = localFont({
   ],
   variable: "--font-bornomala",
   display: "swap",
+  fallback: ["system-ui", "-apple-system", "Segoe UI", "sans-serif"],
 });
 
 export const metadata = {
@@ -39,9 +32,11 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="bn"
-      className={`${fontRoboto.variable} ${fontBornomala.variable} h-full antialiased scroll-smooth`}
+      className={`${fontBornomala.variable} h-full antialiased scroll-smooth`}
     >
-      <body className="min-h-full flex flex-col font-sans bg-[var(--bg-primary)] text-slate-800 selection:bg-sky-500/20 selection:text-sky-700">
+      <body
+        className={`${fontBornomala.className} min-h-full flex flex-col font-sans bg-[var(--bg-primary)] text-slate-800 selection:bg-sky-500/20 selection:text-sky-700`}
+      >
         <LanguageProvider>
           <CursorTrail />
           <MaintenanceModal />

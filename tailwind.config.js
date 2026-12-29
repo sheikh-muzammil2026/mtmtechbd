@@ -8,9 +8,8 @@ const config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["var(--font-roboto)", "var(--font-bornomala)", "sans-serif"],
+        sans: ["var(--font-bornomala)", "system-ui", "-apple-system", "sans-serif"],
         bornomala: ["var(--font-bornomala)", "sans-serif"],
-        roboto: ["var(--font-roboto)", "sans-serif"],
       },
     },
   },

@@ -44,22 +44,21 @@
   --color-brand-secondary: var(--brand-secondary);
   --color-brand-emerald: var(--brand-emerald);
   --color-brand-amber: var(--brand-amber);
-  --font-sans: var(--font-roboto), var(--font-bornomala), sans-serif;
-  --font-roboto: var(--font-roboto), sans-serif;
+  --font-sans: var(--font-bornomala), system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-bornomala: var(--font-bornomala), sans-serif;
-  --font-mono: var(--font-roboto), var(--font-bornomala), ui-monospace, SFMono-Regular, monospace;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, var(--font-bornomala), monospace;
 }
 
 html {
   scroll-behavior: smooth;
   color-scheme: light;
-  font-family: var(--font-roboto), var(--font-bornomala), sans-serif;
+  font-family: var(--font-bornomala), system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 body {
   background-color: var(--bg-primary);
   color: var(--text-body);
-  font-family: var(--font-roboto), var(--font-bornomala), sans-serif;
+  font-family: var(--font-bornomala), system-ui, -apple-system, "Segoe UI", sans-serif;
   font-display: swap;
   overflow-x: hidden;
 }
